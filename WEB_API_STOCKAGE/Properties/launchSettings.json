@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "WEB_API_STOCKAGE": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:63472;http://localhost:63473"
+    }
+  }
+}

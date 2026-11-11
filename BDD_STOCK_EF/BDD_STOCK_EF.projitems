@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <MSBuildAllProjects Condition="'$(MSBuildVersion)' == '' Or '$(MSBuildVersion)' &lt; '16.0'">$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <SharedGUID>ce8a30a4-9ee8-4848-bba9-b1eb2a890b43</SharedGUID>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration">
+    <Import_RootNamespace>BDD_STOCK_EF</Import_RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\BDD_STOCK.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\EMBALLAGE.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\ENTREPOT.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\PRODUIT.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\STOCKAGE.cs" />
+  </ItemGroup>
+</Project>

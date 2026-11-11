@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="BDD_STOCK_EF/BDD_STOCK_EF.shproj" Id="ce8a30a4-9ee8-4848-bba9-b1eb2a890b43" />
+  <Project Path="SQL_STOCK_EF/SQL_STOCK_EF.sqlproj" Id="077f53d3-6255-4947-a1c8-c4e759b383c7">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TEST_BDD_STOCK/TEST_BDD_STOCK.csproj" />
+  <Project Path="WEB_API_STOCKAGE/WEB_API_STOCKAGE.csproj" Id="1dd8b3f1-7e00-4d9b-a533-7c434f388420" />
+</Solution>

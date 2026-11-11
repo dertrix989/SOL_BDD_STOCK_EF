@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <MSBuildAllProjects Condition="'$(MSBuildVersion)' == '' Or '$(MSBuildVersion)' &lt; '16.0'">$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+    <HasSharedItems>true</HasSharedItems>
+    <SharedGUID>f4e6a355-b463-4faf-bc2c-870f984b5ead</SharedGUID>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration">
+    <Import_RootNamespace>BDD_STOCK</Import_RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\BDD_STOCK.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\PRODUIT.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)MODELS\STOCKAGE.cs" />
+  </ItemGroup>
+</Project>
