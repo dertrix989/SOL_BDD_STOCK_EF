@@ -10,9 +10,6 @@ namespace WEB_API_STOCKAGE
         {
             var Factory = WebApplication.CreateBuilder();
 
-
-           
-
             Factory.Services.AddOpenApi();
             Factory.Services.AddControllers();
             Factory.Services.AddDbContext<BDD_STOCK>();
